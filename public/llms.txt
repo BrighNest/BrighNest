@@ -1,0 +1,31 @@
+# BrighNest Cleaning
+
+> BrighNest Cleaning is a residential, commercial, and specialty cleaning
+> company serving Levittown, PA, Bucks County, Greater Philadelphia, and
+> nearby New Jersey (Mercer & Burlington counties). Vetted, insured teams,
+> eco-friendly products, and flat-rate pricing.
+
+Contact: brighnestcleaning2025@gmail.com · (215) 436-9355
+Service area: Bucks County PA, Philadelphia County PA, Montgomery County PA,
+Mercer County NJ, Burlington County NJ.
+
+## Services
+
+- [Residential Cleaning](https://www.brighnestcleaning.com/services/residential-cleaning): Recurring, deep, and move-in/move-out cleaning for homes, condos & apartments.
+- [Commercial Cleaning](https://www.brighnestcleaning.com/services/commercial-cleaning): Office and business cleaning, after-hours or on schedule.
+- [Post-Construction Cleaning](https://www.brighnestcleaning.com/services/post-construction-cleaning): Fine-dust removal and detail cleaning after builds and remodels.
+- [Window Cleaning](https://www.brighnestcleaning.com/services/window-cleaning): Streak-free interior and exterior window cleaning for homes and businesses.
+- [Deep Cleaning](https://www.brighnestcleaning.com/services/deep-cleaning): Top-to-bottom cleaning reset covering every room in detail.
+
+## Pages
+
+- [Home](https://www.brighnestcleaning.com/): Overview of services, service area, and instant quote request form.
+- [Gallery](https://www.brighnestcleaning.com/gallery): Before/after photos of completed cleaning projects.
+
+## Notes
+
+- Pricing is flat-rate and quoted per job after a short request form; no
+  prices are published site-wide since they depend on property size and
+  condition.
+- The Service Agreement and Privacy Policy pages are intentionally excluded
+  from indexing (noindex) and are not listed here.

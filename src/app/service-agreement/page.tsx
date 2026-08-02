@@ -224,6 +224,38 @@ export default function ServiceAgreementPage() {
               Company may instead or additionally require the $75.00 prepayment described in
               Section 7.
             </p>
+            <p>
+              <strong>Payment Authorization.</strong> If the Client has a valid payment method on
+              file and the outstanding balance is not paid upon completion of the service by
+              another accepted payment method (cash, check, Zelle, or other approved method), the
+              Company is authorized to charge the payment method on file for the remaining balance
+              due.
+            </p>
+            <p>
+              If the Client cannot be reached within a reasonable time after completion of the
+              service regarding payment, the Company may process the payment using the saved
+              payment method without further notice.
+            </p>
+            <p>
+              This authorization remains in effect for all services provided under this Agreement
+              until the Client removes the payment method on file or provides written notice
+              revoking this authorization.
+            </p>
+            <p>
+              <strong>Chargebacks.</strong> The Client agrees not to initiate a chargeback for
+              services that have been completed in accordance with the agreed scope of work. If a
+              chargeback is filed without a valid basis, the Company reserves the right to recover
+              the outstanding balance, chargeback fees, collection costs, court costs, reasonable
+              attorney&rsquo;s fees where permitted by law, and any other expenses incurred in
+              enforcing this Agreement.
+            </p>
+            <p>
+              If any payment is declined or returned unpaid, the Client remains responsible for
+              the full outstanding balance and may be charged any actual fees incurred by the
+              Company as a result of the failed payment, including payment processing fees,
+              collection costs, court costs, and other costs permitted by applicable law. A $35
+              declined payment fee may be charged for any payment that is returned or declined.
+            </p>
 
             <h2 id="add-ons">5. Additional Services &amp; Add-On Charges</h2>
             <p>
