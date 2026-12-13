@@ -1,4 +1,7 @@
 import type { Metadata } from "next";
+import { GoogleAnalytics } from "@next/third-parties/google";
+import { ClickTracker } from "@/components/seo/ClickTracker";
+import { GA_ID } from "@/lib/analytics";
 import { Bricolage_Grotesque, Manrope } from "next/font/google";
 import { BUSINESS, OG_IMAGE, SITE_URL } from "@/lib/constants";
 import "./globals.css";
@@ -42,7 +45,11 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en" className={`${display.variable} ${body.variable}`}>
-      <body>{children}</body>
+      <body>
+        {children}
+        {GA_ID && <ClickTracker />}
+      </body>
+      {GA_ID && <GoogleAnalytics gaId={GA_ID} />}
     </html>
   );
 }

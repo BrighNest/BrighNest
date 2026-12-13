@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { Icon, type IconName } from "@/components/ui/Icon";
+import { track } from "@/lib/analytics";
 
 const SERVICE_OPTIONS = [
   "Residential cleaning",
@@ -35,13 +36,20 @@ export function QuoteForm({ lockedService }: { lockedService?: string }) {
     setSubmitting(true);
     setError(false);
     try {
+      const data = new FormData(e.currentTarget);
       const res = await fetch(FORMSPREE_ENDPOINT, {
         method: "POST",
-        body: new FormData(e.currentTarget),
+        body: data,
         headers: { Accept: "application/json" },
       });
       if (!res.ok) throw new Error(`Formspree responded ${res.status}`);
       setSent(true);
+      // GA4 recommended lead event — mark as a Key event in GA admin.
+      track("generate_lead", {
+        form_name: "quote_form",
+        service: String(data.get("service") ?? ""),
+        page_path: window.location.pathname,
+      });
     } catch {
       setError(true);
     } finally {

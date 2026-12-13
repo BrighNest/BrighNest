@@ -52,7 +52,18 @@ export default function PrivacyPolicyPage() {
               <Link href="/service-agreement">Service Agreement</Link> and this Privacy Policy,
               together with your submission. We may also automatically collect limited technical
               information, such as your browser type, device, and general usage data, through
-              standard web technologies.
+              standard web technologies. We use Google Analytics, which sets cookies to help us
+              understand how visitors use our website (for example, which pages are viewed and
+              whether a quote form was sent). Google Analytics does not receive the contents of
+              your quote request. You can learn how Google uses this data at{" "}
+              <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">
+                policies.google.com/technologies/partner-sites
+              </a>{" "}
+              and opt out with the{" "}
+              <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener noreferrer">
+                Google Analytics Opt-out Browser Add-on
+              </a>
+              .
             </p>
 
             <h2>How we use your information</h2>
